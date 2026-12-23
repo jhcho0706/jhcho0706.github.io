@@ -305,7 +305,7 @@ article.about > section + section {
 
 .news-item {
   display: grid;
-  grid-template-columns: 76px 1fr;
+  grid-template-columns: 52px 1fr;
   gap: 10px;
   align-items: baseline;
   font-size: var(--fs-6);
