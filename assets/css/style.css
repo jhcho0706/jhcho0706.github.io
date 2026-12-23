@@ -241,6 +241,24 @@ article.about {
   line-height: 1.65;
 }
 
+.research-tags {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.research-tag {
+  font-size: var(--fs-8);
+  font-weight: var(--fw-500);
+  color: var(--accent-dark);
+  background: var(--accent-tint);
+  border: 1px solid var(--accent-ring);
+  padding: 3px 9px;
+  border-radius: 999px;
+  line-height: 1.4;
+}
+
 .contacts-list {
   display: grid;
   grid-template-columns: 1fr;
