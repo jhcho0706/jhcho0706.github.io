@@ -245,6 +245,7 @@ article.about {
   width: 100%;
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 6px;
 }
 
@@ -257,6 +258,7 @@ article.about {
   padding: 3px 9px;
   border-radius: 999px;
   line-height: 1.4;
+  white-space: nowrap;
 }
 
 .contacts-list {
@@ -717,7 +719,7 @@ article.about > section + section {
   }
 
   main {
-    max-width: 1200px;
+    max-width: 1225px;
     margin-inline: auto;
     display: flex;
     justify-content: center;
@@ -728,7 +730,7 @@ article.about > section + section {
   .sidebar {
     position: sticky;
     top: 32px;
-    width: 300px;
+    width: 325px;
     flex-shrink: 0;
     max-height: max-content;
     margin-bottom: 0;
