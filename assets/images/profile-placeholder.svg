@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" width="300" height="360" role="img" aria-label="Jaehun Cho profile placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f4f6" />
+      <stop offset="100%" stop-color="#efe6ea" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A61955" />
+      <stop offset="100%" stop-color="#801341" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="360" fill="url(#bg)" />
+  <circle cx="150" cy="128" r="44" fill="url(#accent)" opacity="0.16" />
+  <path d="M74 286c8-48 40-78 76-78s68 30 76 78" fill="url(#accent)" opacity="0.12" />
+  <text x="150" y="143" text-anchor="middle" font-family="Poppins, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="600" letter-spacing="2" fill="#A61955">JC</text>
+  <text x="150" y="324" text-anchor="middle" font-family="Poppins, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" letter-spacing="1.2" fill="#801341" opacity="0.72">PROFILE PHOTO</text>
+</svg>
