@@ -300,14 +300,14 @@ article.about > section + section {
 .news-list {
   display: flex;
   flex-direction: column;
-  gap: 11px;
+  gap: 16px;
 }
 
 .news-item {
   display: grid;
   grid-template-columns: 52px 1fr;
   gap: 10px;
-  align-items: baseline;
+  align-items: start;
   font-size: var(--fs-6);
   font-weight: var(--fw-300);
   line-height: 1.65;
@@ -318,7 +318,14 @@ article.about > section + section {
   font-weight: var(--fw-600);
   font-size: var(--fs-7);
   color: var(--text-heading);
+  line-height: 1.65;
   white-space: nowrap;
+}
+
+.news-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 }
 
 .news-item p {
